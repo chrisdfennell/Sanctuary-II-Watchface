@@ -1,0 +1,81 @@
+========================================================================
+GARMIN CONNECT IQ STORE LISTING INFO - SANCTUARY II WATCH FACE
+========================================================================
+
+------------------------------------------------------------------------
+FIELD: Title (Max 50 characters)
+------------------------------------------------------------------------
+Sanctuary II — Gothic Analog Watch Face
+
+(Alternates: "Sanctuary II — Diablo Analog Watch Face" /
+ "Sanctuary II: Gothic Sword Analog Watch Face")
+
+
+------------------------------------------------------------------------
+FIELD: Description (Max 4000 characters)
+------------------------------------------------------------------------
+Sanctuary II is a premium, high-fidelity gothic analog watch face inspired by the dark cathedral aesthetic and resource globes of classic action-RPGs. Custom gothic sword hands keep time against a detailed cathedral backdrop, flanked by four sub-dials displaying your vital stats as a tactical HUD.
+
+STATS & SUB-DIALS
+• DIGITAL TIME (left): 12/24h digital time under a vector clock icon.
+• CALENDAR (right): Month and day under a vector calendar icon.
+• LIFE GLOBE (lower-left, crimson): your Body Battery, filling from the bottom 0–100% under a heart icon.
+• MANA GLOBE (lower-right, sapphire): your device battery, 0–100% under a resource drop icon.
+
+GOTHIC DESIGN DETAILS
+• Custom-styled analog sword hands (silver-gray fills, crimson outlines).
+• Central thin red second hand (active mode only).
+• Outer dial ring featuring inward-pointing sword hour indicators, minute labels, and detailed ticks.
+• Ornate riveted gold metal bezels framing all four sub-dials.
+
+BUILT FOR YOUR DISPLAY
+Sanctuary II adapts to your panel:
+• AMOLED (Fenix 8 / tactix 8 / quatix 8 and Fenix 8 Pro): smooth gradient resource fills, specular highlights, and active background illumination.
+• MIP / Solar (tactix 8 Solar, Fenix 8 Solar): high-contrast flat fills and optimized black backdrops tuned for maximum sunlight readability.
+Everything is laid out relative to your screen, so it looks right on every supported case size.
+
+ALWAYS-ON FRIENDLY
+On AMOLED, the always-on display switches to a burn-in-safe variant — dim clock hands and thin globe outlines. MIP panels always show the full face.
+
+SETTINGS
+• Show Date — toggle the date line
+• Step Goal Override — set a custom steps target for the XP bar, or use your watch's own goal
+
+PRIVACY
+Sanctuary II uses only the SensorHistory permission to read Body Battery. It does not collect or transmit any data off your watch.
+
+SUPPORTED DEVICES
+tactix 8 (AMOLED & Solar), Fenix 8 (43/47/51mm AMOLED), Fenix 8 Solar, Fenix 8 Pro, quatix 8.
+
+Equip Sanctuary II, and keep watch.
+
+
+------------------------------------------------------------------------
+FIELD: What's New in this Version (Max 4000 characters)
+------------------------------------------------------------------------
+Version 1.0.1 — Solar & MIP support
+
+Sanctuary II now runs beautifully on memory-in-pixel (MIP) displays like the tactix 8 Solar and Fenix 8 Solar — not just AMOLED.
+
+• Per-display fonts: the Exocet typeface is now sized for every panel (454, 416, 280, and 260 px), so the time, date, and labels fit cleanly on the smaller Solar screens.
+• Clean flat globes on MIP: the LIFE and MANA globes use a crisp two-tone fill tuned for MIP's palette — no gradient banding — while AMOLED keeps the smooth liquid gradient and full background art.
+• Full face in always-on on MIP: these panels stay in low power but still show the whole display, so Sanctuary II now renders the complete face there. (The dimmed always-on variant is reserved for AMOLED burn-in protection.)
+• Solid-black background on MIP for maximum contrast and sunlight legibility.
+• More robust rendering: the screen always clears to black first, preventing stale-pixel artifacts.
+
+On a Fenix 8 or tactix 8 AMOLED? Your experience is unchanged — rich gradients, glows, and the gothic background remain.
+
+Thanks for wearing Sanctuary II!
+
+
+------------------------------------------------------------------------
+FIELD: Settings (Select Yes/No as indicated)
+------------------------------------------------------------------------
+Category: Watch Faces
+Subcategory: Digital
+ANT+ Profiles: No
+Regional Limits: No
+Monetization: No
+Do you collect personal or sensitive data?: No
+Is this app designed for a specific company or event?: No
+========================================================================
