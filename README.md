@@ -1,4 +1,6 @@
 # Sanctuary II
+
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/Sanctuary-II-Watchface.svg)](https://github.com/chrisdfennell/Sanctuary-II-Watchface)
  
 A Diablo-inspired **analog watch face** for the **Garmin tactix 8**, written in Monkey C
 for Connect IQ.
